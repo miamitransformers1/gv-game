@@ -1,0 +1,22 @@
+{
+  "name": "gv-game",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Business Life Simulator — a persistent, multiplayer simulation of a person's financial and business life.",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "sim": "npm run run --workspace packages/sim",
+    "dev": "npm run dev --workspace packages/client",
+    "client:build": "npm run build --workspace packages/client",
+    "server:dev": "npm run dev --workspace packages/server",
+    "typecheck": "tsc -b"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.19",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

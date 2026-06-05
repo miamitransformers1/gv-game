@@ -1,0 +1,11 @@
+{
+  "name": "@gv/sim",
+  "version": "0.0.1",
+  "description": "The pure, deterministic simulation core for Business Life Simulator. No I/O, no network, no database — just functions and types.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "run": "tsx src/run.ts",
+    "typecheck": "tsc -b"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@gv/server",
+  "version": "0.0.1",
+  "description": "The always-on runtime: the tick worker that advances each world 24/7, plus the REST + WebSocket API the client connects to. (Step 6 — Postgres/Redis wired in then.)",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc -b"
+  }
+}
